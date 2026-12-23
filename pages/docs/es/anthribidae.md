@@ -73,17 +73,17 @@ Estoy interesada en la diversidad e historia evolutiva de los grupos Neotropical
 
 ---
 
-### **Presentaciones Selectas** (* Presentadora)
+### **Presentaciones Selectas** 
 
-- **Orellana KS***. (2024). Improving Accessibility of Entomological Collections for the Study of Neotropical Anthribidae. Entomological Collections Network Annual Meeting. Phoenix, Arizona, USA.
+- **Orellana KS**. (2024). Improving Accessibility of Entomological Collections for the Study of Neotropical Anthribidae. Entomological Collections Network Annual Meeting. Phoenix, Arizona, USA.
 
-- **Orellana KS***. (2024). Generating an Illustrated Catalog of Anthribidae (Coleoptera: Curculionoidea) with TaxonWorks and TaxonPages. TaxonWorks Together 2024 (virtual).
+- **Orellana KS**. (2024). Generating an Illustrated Catalog of Anthribidae (Coleoptera: Curculionoidea) with TaxonWorks and TaxonPages. TaxonWorks Together 2024 (virtual).
 
-- **Orellana KS***, Mermudes JRM, Franz N. (2023). Advances in the Study of Central American Anthribidae. Online Weevil Workers Meeting, Texas Tech University, United States Department of Agriculture, Canadian Museum of Nature (virtual).
+- **Orellana KS**, Mermudes JRM, Franz N. (2023). Advances in the Study of Central American Anthribidae. Online Weevil Workers Meeting, Texas Tech University, United States Department of Agriculture, Canadian Museum of Nature (virtual).
 
-- **Orellana KS***. (2022). The O’Brien Collection, a valuable resource for the study of Anthribidae. Online Weevil Workers Meeting, Texas Tech University, United States Department of Agriculture, Canadian Museum of Nature (virtual).
+- **Orellana KS**. (2022). The O’Brien Collection, a valuable resource for the study of Anthribidae. Online Weevil Workers Meeting, Texas Tech University, United States Department of Agriculture, Canadian Museum of Nature (virtual).
 
-- **Orellana KS***. (2020). Current studies on Central American Anthribidae (Coleoptera: Curculionoidea): The impressive diversity of fungus weevils in Panama. Entomological Society of America Annual Meeting (virtual).
+- **Orellana KS**. (2020). Current studies on Central American Anthribidae (Coleoptera: Curculionoidea): The impressive diversity of fungus weevils in Panama. Entomological Society of America Annual Meeting (virtual).
 
 ---
 
