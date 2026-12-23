@@ -14,7 +14,7 @@ permalink: /docs/about
 
 | [**ORCID**](https://orcid.org/0000-0002-4098-5823) | [**ResearchGate**](https://www.researchgate.net/profile/Samanta-Orellana) | [**Bionomia**](https://bionomia.net/0000-0002-4098-5823) |
 
-<img width="2048" height="1432" alt="FieldWorkPanama" src="https://github.com/user-attachments/assets/0a31adf1-9edf-4984-8c55-924c19eb804e" />
+<img width="2048" height="1122" alt="FieldWorkPanama_" src="https://github.com/user-attachments/assets/36db4546-1935-4655-abe8-456485b276b1" />
 
 
 ### **Education**
