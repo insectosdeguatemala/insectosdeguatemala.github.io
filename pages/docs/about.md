@@ -25,6 +25,11 @@ permalink: /docs/about
 
 ---
 
+### **Additional Training**
+- **Ph.D. in Evolutionary Biology**, School of Life Sciences, Arizona State University, Tempe, AZ, United States of America (2024).
+
+---
+
 ### **Professional Experience**
 
 - [**Postdoctoral Researcher**](https://biodiversity.ku.edu/people/samanta-orellana), Biodiversity Institute and Natural History Museum, University of Kansas, Lawrence, KS, United States of America (2025-present)
@@ -38,6 +43,7 @@ permalink: /docs/about
 - **Private Environmental Consultant.** Environmental and Biological Studies of Guatemala, National Association of Private Natural Reserves in Guatemala, National Association of Coffee-Farmers, among others. Guatemala City, Guatemala. (2014-2016).
 
 ---
+
 ### **Service**
 
 -  [**Symbiota Support Hub**](https://symbiota.org/about-us/). Coordinator for Communities in Latin America. (2021-present)
