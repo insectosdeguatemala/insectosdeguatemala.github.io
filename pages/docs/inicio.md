@@ -8,7 +8,7 @@ permalink: /docs/inicio
 
 
 ---
-<img style="float: left;" width="300" height="400" alt="SOre" src="https://github.com/samantaorellana/samantaorellana.github.io/blob/main/assets/theme/images/HeaderPhotowhite2.png?raw=true">
+<img width="4116" height="1870" alt="SO" src="https://github.com/user-attachments/assets/121c9a62-28d0-47dd-9ea8-f48b2f9f818e" />
 
 **¡Bienvenidos!** Soy una bióloga y entomóloga guatemalteca interesada en [colecciones de historia natural](https://es.bionomia.net/0000-0002-4098-5823). Mis investigaciones se enfocan la diversidad y sistemática de Anthribidae (Coleoptera: Curculionoidea) neotropicales, así como la movilización de datos e imágenes de especímenes. Como parte del equipo [Symbiota](https://symbiota.org/about-us/) y la [red de GBIF](https://www.gbif.org/mentors), colaboro activamente con colecciones latinoamericanas para avanzar sus iniciativas de datos de biodiversidad. No duden en [contactarme](https://orcid.org/0000-0002-4098-5823) para discutir colaboraciones.
 
