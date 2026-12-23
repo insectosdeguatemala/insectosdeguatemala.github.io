@@ -14,6 +14,9 @@ permalink: /docs/about
 
 | [**ORCID**](https://orcid.org/0000-0002-4098-5823) | [**ResearchGate**](https://www.researchgate.net/profile/Samanta-Orellana) | [**Bionomia**](https://bionomia.net/0000-0002-4098-5823) |
 
+<img width="2048" height="1432" alt="FieldWorkPanama" src="https://github.com/user-attachments/assets/0a31adf1-9edf-4984-8c55-924c19eb804e" />
+
+
 ### **Education**
 - **Ph.D. in Evolutionary Biology**, School of Life Sciences, Arizona State University, Tempe, AZ, United States of America (2024).
 - **M.Sc. in Entomology**, Universidad de Panama, Panama City, Panama (2018).
