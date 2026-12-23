@@ -25,8 +25,11 @@ permalink: /docs/about
 
 ---
 
-### **Additional Training**
-- **Ph.D. in Evolutionary Biology**, School of Life Sciences, Arizona State University, Tempe, AZ, United States of America (2024).
+### **Complementary Training**
+ 
+- [**Global Nodes Training**](https://globalnodes.gbif.org/en/2025gnt/). Global Biodiversity Information Facility, Bogota, Colombia (2025).
+- [**Entomological Collection Management Workshop.**](https://ecnweb.net/workshop/alumni/) Entomological Collection Network and Arizona State University, Arizona, USA (2022).
+- **Digitization Academy: Introduction to Biodiversity Specimen Digitization.** iDigBio, University of Florida, Florida State University and Florida Museum, virtual (2018)
 
 ---
 
