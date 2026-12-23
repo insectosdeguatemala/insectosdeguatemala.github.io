@@ -6,6 +6,8 @@ background: /assets/theme/images/SOheaderpurple.jpg
 permalink: /
 ---
 
+<img width="4116" height="2338" alt="SamantaAtKU8" src="https://github.com/user-attachments/assets/33362098-5f31-4878-8864-eff5838bfc34" />
+
 <img width="4116" height="2338" alt="SamantaAtKU7" src="https://github.com/user-attachments/assets/79321405-7edc-4289-b219-95a3d4676f52" />
 
 **Welcome!** I am a Guatemalan biologist and entomologist interested in [natural history collections](https://bionomia.net/0000-0002-4098-5823). My research focuses on the diversity and systematics of Neotropical [fungus weevils](https://samantaorellana.github.io/docs/anthribidae) (Curculionoidea: Anthribidae) and mobilization of specimen data and images. As part of the [Symbiota team](https://symbiota.org/about-us/) and the [GBIF Network](https://www.gbif.org/mentors), I actively collaborate with Latin American collections to advance their [biodiversity data initiatives](https://samantaorellana.github.io/docs/biodiversitydata). Don't hesitate to [contact](https://orcid.org/0000-0002-4098-5823) me to discuss collaborations. 
