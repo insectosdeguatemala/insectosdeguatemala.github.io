@@ -12,8 +12,6 @@ permalink: /
 **Welcome!** I am a Guatemalan biologist and entomologist with extensive experience in [natural history collections](https://bionomia.net/0000-0002-4098-5823) and digitizaton platforms. My research includes diversity and systematics of Neotropical [fungus weevils](https://samantaorellana.github.io/docs/anthribidae) (Curculionoidea: Anthribidae), and mobilization of specimen data and images. As part of the [Symbiota team](https://symbiota.org/about-us/) and the [GBIF Network](https://www.gbif.org/mentors), I actively collaborate with Latin American collections to advance their [biodiversity data initiatives](https://samantaorellana.github.io/docs/biodiversitydata). Don't hesitate to [contact](https://orcid.org/0000-0002-4098-5823) me to discuss collaborations. 
 
 ---
-{:.alert .alert-info} 
-News and Publications.
 
 | **★ Check our new BID project** [_"Increasing open biodiversity information in Central America through digitized collections"_](https://www.gbif.org/project/BID-REG2025-081/increasing-open-biodiversity-information-in-central-america-through-digitized-collections), funded by GBIF and the European Union. |
 | **★ New publication** [_"New provincial and additional records of Araecerus fasciculatus (De Geer, 1775) (Coleoptera, Curculionoidea, Anthribidae) for Costa Rica"_](https://doi.org/10.15560/22.6.1145), in collaboration with University of Costa Rica in Guanacaste.|
