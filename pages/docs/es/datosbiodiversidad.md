@@ -73,7 +73,11 @@ He trabajado y colaborado como voluntaria en colecciones de historia natural por
 
 ---
 
-### **Presentaciones** (* Presentadora)
+### **Presentaciones Selectas** (* Presentadora)
+
+-**Orellana KS***, Falin Z, Osborn R, Gonzalez V, Franz NM. (2026). Updates on Data Mobilization in the KU Entomology Collection. TDWG 2026, Oslo, Norway.
+
+-**Orellana KS***, Falin Z, Fitzsimmons G, Stewart A, Bentley A, Franz NM. (2026). Integrating Digital Resources to Increase Biodiversity Information in Latin America. Digital Data Conference, iDigBio, USA (virtual). https://doi.org/10.6084/m9.figshare.32594904 
 
 - **Orellana KS***, López ZM, Quezada ML, Yoshimoto J, Prado LM, Ambrocio A, Franz N, Gilbert E (2025) Five Years of the Guatemala Biodiversity Portal: Increasing Capacities for the Mobilization of Natural History Collections Using Symbiota. Biodiversity Information Science and Standards 9: e178671. [https://doi.org/10.3897/biss.9.178671](https://doi.org/10.3897/biss.9.178671)
 
@@ -84,8 +88,6 @@ He trabajado y colaborado como voluntaria en colecciones de historia natural por
 - Castillo-Cabrera FJ, Roldán RA, Barrios MV, Burgos-Barrios CL, Grajeda AL, García MJ, Cruz H, Morales-Mérida JR, Tenez ED, Vásquez M, Agreda EO, Velásquez I, Eufragio A, Barahona-Fong R, Yurrita CL, **Orellana KS***. (2024). Interactive Checklists to Increase Access to Urban Biodiversity Information in Guatemala. Biodiversity Information Science and Standards 8:e137732. [https://doi.org/10.3897/biss.8.137732](https://doi.org/10.3897/biss.8.137732).
 
 - **Orellana KS***, Gilbert E, Walker LJ, Pearson K, Prado LR, Post G, Yost J, Franz N. (2022). Taxonomic Curation in a Multi-taxa Symbiota Portal. Biodiversity Information Science and Standards, 6, e93671. [https://doi.org/10.3897/biss.6.93671](https://doi.org/10.3897/biss.6.93671)
-
-Lista completa de presentaciones [aquí](https://samantaorellana.github.io/docs/es/acerca).
 
 <img width="800" height="558.5" alt="570998573_10163308859859110_5259131591659541603_n" src="https://github.com/user-attachments/assets/2cce8507-cc6f-4428-843a-f61d6a5d439b" />
 
