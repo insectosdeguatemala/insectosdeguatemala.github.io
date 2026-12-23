@@ -8,14 +8,11 @@ permalink: /docs/es/anthribidae
 
 | [<img width="100" height="35" alt="englishbutton" src="https://github.com/user-attachments/assets/56570240-54b0-4355-9891-7080f8d7c827" />](https://samantaorellana.github.io/docs/anthribidae) |
 
-
----
+<img width="3972" height="1736" alt="6df139f7-0a80-4767-bf29-f8f5f1a16da9" src="https://github.com/user-attachments/assets/6642f0c4-90dc-4f68-86bd-3ce166b93a7c" />
 
 ## **Diversidad y Sistemática de Anthribidae Neotropical**
 
 Estoy interesada en la diversidad e historia evolutiva de los grupos Neotropicales de [Anthribidae](https://anthribidae.github.io) (Coleoptera: Curculionoidea). Mi investigación es mayormente basada en colecciones y he publicado catálogos y claves para la fauna de [Guatemala](https://doi.org/10.5281/zenodo.10424024), [Panamá](https://www.researchgate.net/publication/348416935_Catalogue_of_the_Anthribidae_Coleoptera_Curculionoidea_of_Panama_including_new_country_records_and_a_key_to_genera), and [Colombia](https://doi.org/10.21068/2539200X.1149). Una [colaboración](https://doi.org/10.1111/syen.12674) reciente resultó en actualizaciones en la clasificación superior de la familia, basadas en evidencia molecular. Actualmente, estoy enfocada en inventariar la fauna de Anthribidae de Centroamérica, mientras movilizo datos e imágenes de los especímenes disponibles.  
-
-<img width="3972" height="1736" alt="6df139f7-0a80-4767-bf29-f8f5f1a16da9" src="https://github.com/user-attachments/assets/6642f0c4-90dc-4f68-86bd-3ce166b93a7c" />
 
 ---
 
