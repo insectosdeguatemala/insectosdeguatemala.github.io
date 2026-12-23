@@ -20,3 +20,7 @@ defaults:
       type: posts
     values:
       permalink: "/blog/:year/:slug/"   # Use /blog/yyyy/{filename}/ as permalink for all posts
+
+# COLORS
+colors: 
+  banner: "#444687"
