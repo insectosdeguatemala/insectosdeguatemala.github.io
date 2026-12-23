@@ -12,16 +12,8 @@ permalink: /
 **Welcome!** I am a Guatemalan biologist and entomologist with extensive experience in [natural history collections](https://bionomia.net/0000-0002-4098-5823) and digitizaton platforms. My research includes diversity and systematics of Neotropical [fungus weevils](https://samantaorellana.github.io/docs/anthribidae) (Curculionoidea: Anthribidae), and mobilization of specimen data and images. As part of the [Symbiota team](https://symbiota.org/about-us/) and the [GBIF Network](https://www.gbif.org/mentors), I actively collaborate with Latin American collections to advance their [biodiversity data initiatives](https://samantaorellana.github.io/docs/biodiversitydata). Don't hesitate to [contact](https://orcid.org/0000-0002-4098-5823) me to discuss collaborations. 
 
 ---
-{: .alert .alert-info} 
+{:.alert .alert-info} 
 News and Publications.
-
-{:.alert .alert-warning}
-> You could also organize pages as [Collections](https://jekyllrb.com/docs/collections/), but note that:
-> - Pages in a collection are not part of `site.pages`.
-> - Pages in a collection will not use `layout: default` by default, so you need to set this in the front matter (defaults).
-> - The `:path` placeholder of collection items _includes_ the filename, while it doesn't for pages. So `_my_collection/subdirectory/index.md` with permalink `/:collection/:path/` will result in the page being served from `/my_collection/subdirectory/index/index.html`.
-> - Defaults for custom page attributes (like `toc: true`) cannot be set as part of the collection, only as [front matter defaults](https://jekyllrb.com/docs/step-by-step/09-collections/#front-matter-defaults).
-> - [Custom sorting](https://jekyllrb.com/docs/collections/#custom-sorting-of-documents) is only available in Jekyll 4.0, which is not yet supported on GitHub Pages.
 
 | **★ Check our new BID project** [_"Increasing open biodiversity information in Central America through digitized collections"_](https://www.gbif.org/project/BID-REG2025-081/increasing-open-biodiversity-information-in-central-america-through-digitized-collections), funded by GBIF and the European Union. |
 | **★ New publication** [_"New provincial and additional records of Araecerus fasciculatus (De Geer, 1775) (Coleoptera, Curculionoidea, Anthribidae) for Costa Rica"_](https://doi.org/10.15560/22.6.1145), in collaboration with University of Costa Rica in Guanacaste.|
