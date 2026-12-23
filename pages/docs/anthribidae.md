@@ -58,6 +58,10 @@ I am interested in the diversity and evolutionary history of Neotropical groups 
 
 ### **Select Presentations** 
 
+- **Anthribidae of North America**. (2025). [Weevil Course & Roundup](https://www.curculionoidea.org/weevil-course-roundup-arizona) Smithsonian National Museum of Natural History, Museum of Texas Tech University, Canadian Museum of Nature. Southwestern Research Station, Arizona, USA.
+  
+- **Systematics of Neotropical Anthribidae: Contributions from entomological collections**. (2025). Centro de Investigación en Protección de Cultivos, Museo de Insectos, Universidad de Costa Rica, San José, Costa Rica.
+
 - **Orellana KS**. (2024). Improving Accessibility of Entomological Collections for the Study of Neotropical Anthribidae. Entomological Collections Network Annual Meeting. Phoenix, Arizona, USA.
 
 - **Orellana KS**. (2024). Generating an Illustrated Catalog of Anthribidae (Coleoptera: Curculionoidea) with TaxonWorks and TaxonPages. TaxonWorks Together 2024 (virtual).
