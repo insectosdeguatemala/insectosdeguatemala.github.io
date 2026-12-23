@@ -15,8 +15,6 @@ permalink: /docs/es/acerca
 
 | [**ORCID**](https://orcid.org/0000-0002-4098-5823) | [**ResearchGate**](https://www.researchgate.net/profile/Samanta-Orellana) | [**Bionomia**](https://bionomia.net/0000-0002-4098-5823) |
 
----
-
 ### **Intereses de Investigación**
 - Taxonomía y sistemática de antríbidos (Coleoptera: Curculionoidea).
 - Manejo y digitalización de colecciones entomológicas.
