@@ -75,9 +75,9 @@ He trabajado y colaborado como voluntaria en colecciones de historia natural por
 
 ### **Presentaciones Selectas** (* Presentadora)
 
--**Orellana KS***, Falin Z, Osborn R, Gonzalez V, Franz NM. (2026). Updates on Data Mobilization in the KU Entomology Collection. TDWG 2026, Oslo, Norway.
+- **Orellana KS***, Falin Z, Osborn R, Gonzalez V, Franz NM. (2026). Updates on Data Mobilization in the KU Entomology Collection. TDWG 2026, Oslo, Norway.
 
--**Orellana KS***, Falin Z, Fitzsimmons G, Stewart A, Bentley A, Franz NM. (2026). Integrating Digital Resources to Increase Biodiversity Information in Latin America. Digital Data Conference, iDigBio, USA (virtual). https://doi.org/10.6084/m9.figshare.32594904 
+- **Orellana KS***, Falin Z, Fitzsimmons G, Stewart A, Bentley A, Franz NM. (2026). Integrating Digital Resources to Increase Biodiversity Information in Latin America. Digital Data Conference, iDigBio, USA (virtual). https://doi.org/10.6084/m9.figshare.32594904 
 
 - **Orellana KS***, López ZM, Quezada ML, Yoshimoto J, Prado LM, Ambrocio A, Franz N, Gilbert E (2025) Five Years of the Guatemala Biodiversity Portal: Increasing Capacities for the Mobilization of Natural History Collections Using Symbiota. Biodiversity Information Science and Standards 9: e178671. [https://doi.org/10.3897/biss.9.178671](https://doi.org/10.3897/biss.9.178671)
 
