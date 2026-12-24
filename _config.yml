@@ -1,11 +1,11 @@
 ##theme: jekyll-theme-minimal
 remote_theme: peterdesmet/petridish@3.1
-title: Samanta Orellana, PhD
-description: Fungus weevils & biodiversity data
+title: Insectos de Guatemala
+#description: 
 
 # SOCIAL PROFILES
 social:
-  email: samanta.orellana@ku.com
+  email: samanta.orellana@gmail.com
   bluesky: coleopterasam.bsky.social
   linkedin: https://www.linkedin.com/in/samanta-orellana
   github: ksorellana
@@ -21,6 +21,3 @@ defaults:
     values:
       permalink: "/blog/:year/:slug/"   # Use /blog/yyyy/{filename}/ as permalink for all posts
 
-# COLORS
-colors: 
-  banner: "#444687"
