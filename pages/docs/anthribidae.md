@@ -26,6 +26,7 @@ I am interested in the diversity and evolutionary history of Neotropical groups 
 |**CIPROC** | Museo de Insectos, Universidad de Costa Rica, Costa Rica (Andrés Arias, Humberto Lezama) |
 |**ICN** | Instituto de Ciencias Naturales, Universidad Nacional de Colombia, Colombia (Juan Pablo Botero) |
 |**KUNHM** | University of Kansas Biodiversity Institute and Natural History Museum, USA (Zack Falin) |
+|**MIAC** | Michael Ivie Arthropod Collection, Montana, USA (Mike Ivie, loan) |
 |**MNCR** | Museo Nacional de Costa Rica, formerly INBio, Costa Rica (Marianela Cambronero) |
 |**NMNH** | Smithsonian National Museum of Natural History, USA (Lourdes Chamorro) |
 |**NZAC** | New Zealand Arthropod Collection, New Zealand (Richard Leschen, Grace Hall, loan) |
