@@ -1,7 +1,7 @@
 ---
 layout: home
 title: Insectos de Guatemala
-background: /assets/theme/images/SOheaderpurple.jpg
+background: /assets/theme/images/greenbg.jpg
 permalink: /
 ---
 
