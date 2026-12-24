@@ -12,7 +12,7 @@ permalink: /docs/anthribidae
 
 ## **Diversity and Systematics of Neotropical Anthribidae**
 
-I am interested in the diversity and evolutionary history of Neotropical groups of [Anthribidae](https://anthribidae.github.io) (Coleoptera: Curculionoidea). My research is mainly collections-based and I have published catalogs and keys for the fauna of [Guatemala](https://doi.org/10.5281/zenodo.10424024), [Panama](https://www.researchgate.net/publication/348416935_Catalogue_of_the_Anthribidae_Coleoptera_Curculionoidea_of_Panama_including_new_country_records_and_a_key_to_genera), and [Colombia](https://doi.org/10.21068/2539200X.1149). A recent [collaboration](https://doi.org/10.1111/syen.12674) led to updates on the higher classification of the family, based on molecular data. Currently, I am focused on inventorying the Anthribidae fauna in Central America, while mobilizing data and images from available specimens. 
+I am interested in the diversity and evolutionary history of Neotropical groups of [Anthribidae](https://anthribidae.github.io) (Coleoptera: Curculionoidea). Published catalogs and keys include the fauna of [Guatemala](https://doi.org/10.5281/zenodo.10424024), [Costa Rica](https://checklist.pensoft.net/article/208586/list/8/), [Panama](https://www.researchgate.net/publication/348416935_Catalogue_of_the_Anthribidae_Coleoptera_Curculionoidea_of_Panama_including_new_country_records_and_a_key_to_genera), and [Colombia](https://doi.org/10.21068/2539200X.1149). A recent [collaboration](https://doi.org/10.1111/syen.12674) led to updates on the higher classification of the family, based on molecular data. Currently, I am focused on inventorying Central American fauna, while mobilizing data and images from available specimens. 
 
 ---
 
