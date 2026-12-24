@@ -6,17 +6,21 @@ background: /assets/theme/images/SOheaderpurple.jpg
 permalink: /
 ---
 
-<img width="4116" height="1870" alt="SO" src="https://github.com/user-attachments/assets/aaf9b308-fcb6-457a-8555-797ad5d72a6a" />
+<img width="1536" height="697" alt="Euchromagigantea" src="https://github.com/user-attachments/assets/fc340c59-fec0-40b8-af11-d387f9b4643c" />
 
+**¡Bienvenidos a la página de Insectos de Guatemala!**
 
-**Welcome!** I am a Guatemalan biologist and entomologist with extensive experience in [natural history collections](https://bionomia.net/0000-0002-4098-5823) and digitizaton platforms. My research includes diversity and systematics of Neotropical [fungus weevils](https://samantaorellana.github.io/docs/anthribidae) (Curculionoidea: Anthribidae), and mobilization of specimen data and images. As part of the [Symbiota team](https://symbiota.org/about-us/) and the [GBIF Network](https://www.gbif.org/mentors), I actively collaborate with Latin American collections to advance their [biodiversity data initiatives](https://samantaorellana.github.io/docs/biodiversitydata). Don't hesitate to [contact](https://orcid.org/0000-0002-4098-5823) me to discuss collaborations. 
+Este espacio fue diseñado para recopilar información acerca de los insectos de Guatemala, y busca ser una herramienta de utilidad para estudiantes, docentes e investigadores, al facilitar el acceso a las fuentes de referencia disponibles (colecciones entomológicas, literatura y bases de datos). 
 
 ---
 
-| **★ Check our new BID project** [_"Increasing open biodiversity information in Central America through digitized collections"_](https://www.gbif.org/project/BID-REG2025-081/increasing-open-biodiversity-information-in-central-america-through-digitized-collections), funded by GBIF and the European Union. |
+| **★ Clase Insecta** [_"Increasing open biodiversity information in Central America through digitized collections"_](https://www.gbif.org/project/BID-REG2025-081/increasing-open-biodiversity-information-in-central-america-through-digitized-collections), funded by GBIF and the European Union. |
 | **★ New publication** [_"New provincial and additional records of Araecerus fasciculatus (De Geer, 1775) (Coleoptera, Curculionoidea, Anthribidae) for Costa Rica"_](https://doi.org/10.15560/22.6.1145), in collaboration with University of Costa Rica in Guanacaste.|
 
 ---
+
+<img width="1000" height="765" alt="Lepidoptera_Dircennaklugii-1" src="https://github.com/user-attachments/assets/5b5018c0-ba05-4685-9f99-31592dc2e762" />
+
 
 [![SOhomepage2](https://github.com/user-attachments/assets/a1e4e06a-b9bc-465f-8af0-ea13a353ba3e)](https://samantaorellana.github.io/docs/anthribidae)
 [![SOhomepage3](https://github.com/user-attachments/assets/3547f79a-e7d2-4620-abc8-b38e6d9e269c)](https://samantaorellana.github.io/docs/biodiversitydata)
