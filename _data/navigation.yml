@@ -2,12 +2,14 @@
 
 - text: Home # Note that users can also reach the homepage by clicking the site's title on the left in the navbar
   href: /
-- text: Anthribidae
-  href: /docs/anthribidae
-- text: Biodiversity Data
-  href: /docs/biodiversitydata
-- text: About Me
-  href: /docs/about
-- text: Español
-  href: /docs/inicio
+- text: Clase Insecta
+  href: /clase-insecta
+- text: Colecciones Entomológicas
+  href: /colecciones
+- text: Bases de Datos
+  href: /datos
+- text: Blog
+  href: /blog
+- text: Acerca de
+  href: /acerca
   new_window: true
