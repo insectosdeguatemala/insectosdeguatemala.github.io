@@ -12,7 +12,7 @@ permalink: /docs/es/anthribidae
 
 ## **Diversidad y Sistemática de Anthribidae Neotropical**
 
-Estoy interesada en la diversidad e historia evolutiva de los grupos Neotropicales de [Anthribidae](https://anthribidae.github.io) (Coleoptera: Curculionoidea). Mi investigación es mayormente basada en colecciones y he publicado catálogos y claves para la fauna de [Guatemala](https://doi.org/10.5281/zenodo.10424024), [Panamá](https://www.researchgate.net/publication/348416935_Catalogue_of_the_Anthribidae_Coleoptera_Curculionoidea_of_Panama_including_new_country_records_and_a_key_to_genera), and [Colombia](https://doi.org/10.21068/2539200X.1149). Una [colaboración](https://doi.org/10.1111/syen.12674) reciente resultó en actualizaciones en la clasificación superior de la familia, basadas en evidencia molecular. Actualmente, estoy enfocada en inventariar la fauna de Anthribidae de Centroamérica, mientras movilizo datos e imágenes de los especímenes disponibles.  
+Estoy interesada en la diversidad e historia evolutiva de los grupos Neotropicales de [Anthribidae](https://anthribidae.github.io) (Coleoptera: Curculionoidea). Los catálogos y claves publicadadas abarcan la fauna de [Guatemala](https://doi.org/10.5281/zenodo.10424024), [Costa Rica](https://checklist.pensoft.net/article/208586/list/8/), [Panamá](https://www.researchgate.net/publication/348416935_Catalogue_of_the_Anthribidae_Coleoptera_Curculionoidea_of_Panama_including_new_country_records_and_a_key_to_genera), and [Colombia](https://doi.org/10.21068/2539200X.1149). Una [colaboración](https://doi.org/10.1111/syen.12674) reciente resultó en actualizaciones en la clasificación superior de la familia, basadas en evidencia molecular. Actualmente, estoy enfocada en actualizar inventarios de especies para Centroamérica, mientras movilizo datos e imágenes de los especímenes disponibles.  
 
 ---
 
@@ -20,15 +20,16 @@ Estoy interesada en la diversidad e historia evolutiva de los grupos Neotropical
 
 | **Código** | **Colección** |
 |---|---|
-|**AMNH** | American Museum of Natural History, EEUU (Lee Herman, loan) |
+|**AMNH** | American Museum of Natural History, EEUU (Lee Herman, préstamo) |
 |**ASUCOB** | OBrien Collection, Arizona State University, EEUU (Sangmi Lee) |
 |**ASUHIC** | Hasbrouck Insect Collection, Arizona State University, EEUU (Sangmi Lee) |
 |**CIPROC** | Museo de Insectos, Universidad de Costa Rica, Costa Rica (Andrés Arias, Humberto Lezama) |
 |**ICN** | Instituto de Ciencias Naturales, Universidad Nacional de Colombia, Colombia (Juan Pablo Botero) |
 |**KUNHM** | University of Kansas Biodiversity Institute and Natural History Museum, EEUU (Zack Falin) |
+|**MIAC** | Michael Ivie Arthropod Collection, Montana, EEUU (Mike Ivie, préstamo) |
 |**MNCR** | Museo Nacional de Costa Rica, formerly INBio, Costa Rica (Marianela Cambronero) |
 |**NMNH** | Smithsonian National Museum of Natural History, EEUU (Lourdes Chamorro) |
-|**NZAC** | New Zealand Arthropod Collection, Nueva Zelanda (Richard Leschen, Grace Hall, loan) |
+|**NZAC** | New Zealand Arthropod Collection, Nueva Zelanda (Richard Leschen, Grace Hall, préstamo) |
 |**SOAC** | Samanta Orellana Research Collection, EEUU (Samanta Orellana) |
 |**SSAC** | Salvatore S. Anzaldo Research Collection, EEUU (Salvatore S. Anzaldo) |
 |**UCRG** | Universidad de Costa Rica, Sede Guanacaste, Costa Rica (Jairo Mora) |
