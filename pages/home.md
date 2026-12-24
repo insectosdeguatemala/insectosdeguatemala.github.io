@@ -1,7 +1,6 @@
 ---
 layout: home
-title: Samanta Orellana, PhD
-description:  Fungus weevils, collections & biodiversity data
+title: Insectos de Guatemala
 background: /assets/theme/images/SOheaderpurple.jpg
 permalink: /
 ---
